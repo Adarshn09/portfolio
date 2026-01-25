@@ -33,7 +33,7 @@ const Header = () => {
 
   return (
     <header 
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-black md:bg-transparent ${
         isScrolled 
           ? 'bg-slate-950/95 backdrop-blur-md border-b border-slate-800/50 py-4' 
           : 'bg-transparent py-6'
@@ -50,7 +50,7 @@ const Header = () => {
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }}
           >
-            <span className="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
+            <span className=" bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
               {personalInfo.name.split(' ')[0]}
             </span>
           </a>
