@@ -29,7 +29,7 @@ export const projects = [
     description: "A web-based application that generates QR codes from text, URLs, or contact information. Features customizable size, color, and download options.",
     technologies: ["HTML", "CSS", "JavaScript", "React", "Express"],
     githubLink: "https://github.com/Adarshn09",
-    liveLink: "",
+    liveLink: "https://qr-generator-three-silk.vercel.app/",
     featured: true
   },
   {
