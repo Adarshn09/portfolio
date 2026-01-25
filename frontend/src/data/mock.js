@@ -55,7 +55,7 @@ export const projects = [
     title: "Personal Portfolio Website",
     description: "Responsive portfolio website showcasing projects, skills, and professional experience with modern design and smooth animations.",
     technologies: ["HTML", "CSS", "JavaScript", "Bootstrap"],
-    githubLink: "https://github.com/Adarshn09",
+    githubLink: "https://github.com/Adarshn09/portfolio.git",
     liveLink: "#",
     featured: false
   }
