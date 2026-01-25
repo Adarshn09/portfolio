@@ -39,7 +39,7 @@ export const projects = [
     technologies: ["Html", "Css","JavaScript"],
     githubLink: "https://github.com/Adarshn09/CollegeEventFlow.git",
     liveLink: "#",
-    featured: true
+    featured: false
   },
   {
     id: 3,
@@ -57,7 +57,7 @@ export const projects = [
     technologies: ["HTML", "CSS", "JavaScript", "Bootstrap"],
     githubLink: "https://github.com/Adarshn09/portfolio.git",
     liveLink: "https://portfolio-silk-psi-0okpt2j1p2.vercel.app/",
-       featured: false
+       featured:true
   }
 ];
 
