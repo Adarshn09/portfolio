@@ -1,5 +1,5 @@
 import React from 'react';
-import { Github, Linkedin, Mail, Heart, Instagram } from 'lucide-react';
+import { Github, Linkedin, Mail, Heart, Instagram,Twitter} from 'lucide-react';
 import { personalInfo } from '../data/mock';
 
 // Custom LeetCode SVG Icon Component
@@ -17,6 +17,7 @@ const Footer = () => {
     { icon: <Linkedin className="w-5 h-5" />, href: personalInfo.linkedin, label: 'LinkedIn' },
     { icon: <LeetCodeIcon className="w-5 h-5" />, href: personalInfo.leetcode, label: 'LeetCode' },
     { icon: <Instagram className="w-5 h-5" />, href: personalInfo.instagram, label: 'Instagram' },
+    { icon: <Twitter className="w-5 h-5" />, href: personalInfo.Twitter, label: 'Twitter' },
     { icon: <Mail className="w-5 h-5" />, href: `mailto:${personalInfo.email}`, label: 'Email' }
   ];
 

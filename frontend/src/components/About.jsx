@@ -18,7 +18,7 @@ const About = () => {
     {
       icon: <Laptop className="w-6 h-6" />,
       title: "Interests",
-      description: "AI & Cloud Computing"
+      description: "AI & Cyber security"
     },
     {
       icon: <Target className="w-6 h-6" />,
