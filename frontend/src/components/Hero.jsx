@@ -20,7 +20,7 @@ const Hero = () => {
       </div>
 
       <div className="container mx-auto px-6 relative z-10">
-        <div className="max-w-4xl mx-auto text-center">
+        <div className=" pt-20 md:pt-0 max-w-4xl mx-auto text-center">
           {/* Greeting */}
           <div className="mb-6 animate-fade-in">
             <span className="inline-block px-4 py-2 bg-blue-500/10 border border-blue-500/20 rounded-full text-blue-400 text-sm font-medium">
